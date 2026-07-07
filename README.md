@@ -5,7 +5,7 @@ lots, survey plans, and survey marks for a given address — built for a land
 surveying firm to speed up the manual cadastral research that precedes every
 job.
 
-<img width="800" height="450" alt="Cadastral search result" src="https://github.com/user-attachments/assets/b207a83e-a027-48a0-a022-bf34d3fe87e1" />
+[![MLS Spatial demo](https://img.youtube.com/vi/boD3qL5radw/maxresdefault.jpg)](https://www.youtube.com/watch?v=boD3qL5radw)
 
 ## Overview
 
